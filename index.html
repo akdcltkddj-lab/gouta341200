@@ -850,9 +850,11 @@
 
     <!-- 클리어 화면 -->
     <div id="endOverlay" class="overlay" style="display: none;">
-      <h1>💜 200% 허식「자(茈)」 완료! 💜</h1>
+      <h1>💜 200% 허식「자(茈)」공투 성공! 💜</h1>
       <p id="endStats"></p>
-
+      <p id="failStats"></p>
+      <p style="color:#ff9eb1;"><strong>우타히메:</strong> "..이따봐, 고죠."</p>
+      <p style="color:#8fd3ff;"><strong>고죠:</strong> "걱정마. 난 최강이니까."</p>
       <button id="retryBtn" class="start-btn">다시 하기</button>
     </div>
 
@@ -868,7 +870,7 @@
 
   <script>
     const DIALOGUES = [
-      { first: "uta", t1: "장난칠 생각 말고 똑바로 받아, 고죠.", second: "gojo", t2: "걱정마~난 최강이니까." },
+      { first: "uta", t1: "장난칠 생각 말고 똑바로 받아, 고죠.", second: "gojo", t2: "준 1급 우타히메만 잘하면 되는걸?" },
       { first: "gojo", t1: "우타히메, 혹시 지금 긴장해? 울어?", second: "uta", t2: "안 울거든! 시끄러우니까 입 다물어!" },
       { first: "gojo", t1: "이 싸움이 끝나면..아니다.", second: "uta", t2: "…뭐야, 하던 말은 끝까지 해." },
       { first: "uta", t1: "출력 올린다! 나한테 맞춰!", second: "gojo", t2: "네네~ 난 우타히메 방울 소리만 듣고 있다고." },
